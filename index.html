@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kicaju 7 Artes — Guardanapos em Patch Apliqué</title>
+<meta name="description" content="Guardanapos artesanais feitos à mão em Patch Apliqué pela Kicaju 7 Artes. Peças únicas, costuradas com carinho. R$ 20,00 — aceito encomendas." />
+<meta name="theme-color" content="#c76b4a" />
+
+<link rel="icon" type="image/jpeg" href="logo.jpg" />
+<link rel="apple-touch-icon" href="logo.jpg" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Kicaju 7 Artes — Guardanapos em Patch Apliqué" />
+<meta property="og:description" content="Catálogo de guardanapos artesanais em Patch Apliqué. Peças únicas, feitas à mão com carinho." />
+<meta property="og:image" content="logo.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --cream: #faf5ec;
+    --cream-deep: #f3ebd9;
+    --ink: #2b241d;
+    --ink-soft: #5c4f42;
+    --terracotta: #c76b4a;
+    --terracotta-deep: #a8532f;
+    --olive: #7a7b4a;
+    --rose: #d8a7a0;
+    --line: #e6dcc8;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.6;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .serif { font-family: 'DM Serif Display', serif; font-weight: 400; }
+  .script { font-family: 'Caveat', cursive; }
+
+  /* ── Subtle decorative stitching ── */
+  .stitch-divider {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    color: var(--terracotta);
+    justify-content: center;
+    margin: 14px 0 8px;
+  }
+  .stitch-divider::before,
+  .stitch-divider::after {
+    content: "";
+    height: 1px;
+    flex: 0 0 40px;
+    background-image: linear-gradient(to right, var(--terracotta) 50%, transparent 50%);
+    background-size: 8px 1px;
+  }
+  .stitch-divider span {
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  /* ─────────────── TOP BAR ─────────────── */
+  .topbar {
+    background: var(--ink);
+    color: var(--cream);
+    font-size: 13px;
+    padding: 10px 20px;
+    text-align: center;
+    letter-spacing: 0.08em;
+  }
+  .topbar strong { color: #f7d3a8; font-weight: 500; }
+
+  nav.main {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(250, 245, 236, 0.92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 18px 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .brand {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  .brand-mark {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    align-self: center;
+    border: 1px solid var(--line);
+    background: var(--cream);
+  }
+
+  /* Skip link — visível só ao focar com teclado */
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: var(--ink);
+    color: var(--cream);
+    padding: 10px 16px;
+    z-index: 9999;
+    text-decoration: none;
+    border-radius: 0 0 6px 0;
+    font-size: 14px;
+  }
+  .skip-link:focus {
+    left: 0;
+    outline: 2px solid var(--terracotta);
+    outline-offset: 2px;
+  }
+  .brand-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    letter-spacing: 0.02em;
+  }
+  .brand-tag {
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 34px;
+    font-size: 14px;
+  }
+  nav ul a {
+    color: var(--ink);
+    text-decoration: none;
+    position: relative;
+    transition: color .2s;
+  }
+  nav ul a:hover { color: var(--terracotta); }
+
+  .nav-cta {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 11px 20px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    letter-spacing: 0.04em;
+    transition: all .25s;
+  }
+  .nav-cta:hover { background: var(--terracotta); transform: translateY(-1px); }
+
+  /* ─────────────── HERO ─────────────── */
+  .hero {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 70px 32px 90px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 22px;
+    font-weight: 500;
+  }
+  .hero-eyebrow::before {
+    content: "";
+    width: 28px; height: 1px;
+    background: var(--terracotta);
+  }
+  .hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(44px, 5.8vw, 82px);
+    line-height: 0.98;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--terracotta-deep);
+  }
+  .hero .accent-script {
+    font-family: 'Caveat', cursive;
+    font-size: 42px;
+    color: var(--olive);
+    margin: -4px 0 24px;
+    display: inline-block;
+    transform: rotate(-2deg);
+  }
+  .hero p.lede {
+    font-size: 18px;
+    color: var(--ink-soft);
+    max-width: 480px;
+    margin-bottom: 36px;
+    line-height: 1.65;
+  }
+
+  .price-tag {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 18px 26px;
+    background: var(--cream-deep);
+    border: 1.5px dashed var(--terracotta);
+    border-radius: 4px;
+    margin-bottom: 32px;
+  }
+  .price-tag .from {
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .price-tag .amount {
+    font-family: 'DM Serif Display', serif;
+    font-size: 40px;
+    color: var(--terracotta-deep);
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+  .price-tag .unit {
+    font-size: 14px;
+    color: var(--ink-soft);
+  }
+
+  .hero-ctas {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .btn-primary {
+    background: var(--terracotta);
+    color: white;
+    padding: 16px 30px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all .25s;
+    border: none;
+    cursor: pointer;
+  }
+  .btn-primary:hover {
+    background: var(--terracotta-deep);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(199, 107, 74, 0.3);
+  }
+  .btn-ghost {
+    color: var(--ink);
+    padding: 16px 26px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid var(--ink);
+    transition: all .2s;
+  }
+  .btn-ghost:hover { color: var(--terracotta); border-color: var(--terracotta); }
+
+  /* Hero collage */
+  .hero-collage {
+    position: relative;
+    aspect-ratio: 4/5;
+  }
+  .hero-img {
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    border-radius: 2px;
+    box-shadow: 0 20px 50px -20px rgba(43, 36, 29, 0.25);
+  }
+  .hero-img-1 {
+    inset: 0 30% 20% 0;
+    background-image: url('img/coelhinha-cenoura.png');
+    transform: rotate(-2deg);
+    z-index: 2;
+  }
+  .hero-img-2 {
+    inset: 25% 0 0 35%;
+    background-image: url('img/passarinhos.jpg');
+    transform: rotate(3deg);
+    z-index: 1;
+  }
+  .hero-sticker {
+    position: absolute;
+    bottom: 8%;
+    left: -4%;
+    width: 120px; height: 120px;
+    background: var(--ink);
+    color: var(--cream);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.2;
+    z-index: 3;
+    transform: rotate(-10deg);
+    box-shadow: 0 10px 30px rgba(43, 36, 29, 0.2);
+  }
+  .hero-sticker small {
+    font-family: 'Caveat', cursive;
+    font-style: normal;
+    display: block;
+    font-size: 22px;
+    margin-bottom: -4px;
+    color: #f7d3a8;
+  }
+
+  /* ─────────────── SECTION SHELL ─────────────── */
+  section { scroll-margin-top: 80px; }
+
+  .section-head {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+    text-align: center;
+    margin-bottom: 56px;
+  }
+  .section-head .kicker {
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    font-weight: 500;
+    margin-bottom: 16px;
+  }
+  .section-head h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(34px, 4vw, 54px);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin-bottom: 16px;
+  }
+  .section-head h2 em { font-style: italic; color: var(--terracotta-deep); }
+  .section-head p {
+    max-width: 560px;
+    margin: 0 auto;
+    color: var(--ink-soft);
+    font-size: 16px;
+  }
+
+  /* ─────────────── DIFFERENCIAIS ─────────────── */
+  .features {
+    background: var(--cream-deep);
+    padding: 80px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .features-grid {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 48px;
+  }
+  .feature {
+    text-align: center;
+  }
+  .feature-num {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 36px;
+    color: var(--terracotta);
+    display: inline-block;
+    margin-bottom: 12px;
+    border-bottom: 1px dashed var(--terracotta);
+    padding: 0 10px 4px;
+  }
+  .feature h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+  .feature p {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+  }
+
+  /* ─────────────── CATALOG ─────────────── */
+  .catalog {
+    padding: 100px 0 80px;
+  }
+
+  .filters {
+    max-width: 1280px;
+    margin: 0 auto 48px;
+    padding: 0 32px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .filter-btn {
+    background: transparent;
+    border: 1px solid var(--line);
+    color: var(--ink-soft);
+    padding: 9px 20px;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 13px;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: all .2s;
+  }
+  .filter-btn:hover {
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+  .filter-btn.active,
+  .filter-btn[aria-pressed="true"] {
+    background: var(--ink);
+    color: var(--cream);
+    border-color: var(--ink);
+  }
+  .filter-btn:focus-visible {
+    outline: 2px solid var(--terracotta);
+    outline-offset: 2px;
+  }
+
+  .grid {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 32px;
+  }
+
+  .card {
+    position: relative;
+    cursor: pointer;
+    transition: transform .4s cubic-bezier(.2,.8,.2,1);
+  }
+  .card:hover { transform: translateY(-6px); }
+
+  .card-media {
+    position: relative;
+    aspect-ratio: 4/5;
+    background: var(--cream-deep);
+    overflow: hidden;
+    border-radius: 2px;
+    margin-bottom: 18px;
+  }
+  .card-media::after {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid rgba(255,255,255,0.4);
+    pointer-events: none;
+    z-index: 2;
+    opacity: 0;
+    transition: opacity .3s;
+  }
+  .card:hover .card-media::after { opacity: 1; }
+
+  .card-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .8s cubic-bezier(.2,.8,.2,1);
+  }
+  .card:hover .card-media img { transform: scale(1.06); }
+
+  .card-badge {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    background: var(--cream);
+    color: var(--ink);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-weight: 500;
+    z-index: 3;
+  }
+  .card-badge.new { background: var(--terracotta); color: var(--cream); }
+
+  .card-quick {
+    position: absolute;
+    right: 14px;
+    bottom: 14px;
+    background: var(--cream);
+    color: var(--ink);
+    padding: 10px 16px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: all .3s;
+    z-index: 3;
+  }
+  .card:hover .card-quick { opacity: 1; transform: translateY(0); }
+  .card-quick:hover { background: var(--terracotta); color: var(--cream); }
+
+  .card-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .card-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    line-height: 1.1;
+  }
+  .card-sub {
+    font-size: 13px;
+    color: var(--ink-soft);
+    margin-top: 4px;
+  }
+  .card-price {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    color: var(--terracotta-deep);
+    white-space: nowrap;
+  }
+
+  /* ─────────────── CARE / PROCESSO ─────────────── */
+  .process {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 110px 32px;
+  }
+  .process-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .process h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(34px, 4vw, 52px);
+    line-height: 1.05;
+    margin-bottom: 24px;
+  }
+  .process h2 em { color: #f7d3a8; font-style: italic; }
+  .process p {
+    color: rgba(250, 245, 236, 0.75);
+    font-size: 16px;
+    margin-bottom: 28px;
+    max-width: 500px;
+  }
+  .process-steps {
+    list-style: none;
+    counter-reset: step;
+    display: grid;
+    gap: 22px;
+  }
+  .process-steps li {
+    counter-increment: step;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    align-items: start;
+    padding-bottom: 22px;
+    border-bottom: 1px solid rgba(250, 245, 236, 0.12);
+  }
+  .process-steps li:last-child { border-bottom: none; }
+  .process-steps li::before {
+    content: "0" counter(step);
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 28px;
+    color: #f7d3a8;
+    line-height: 1;
+  }
+  .process-steps h4 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 20px;
+    margin-bottom: 4px;
+    font-weight: 400;
+  }
+  .process-steps small {
+    color: rgba(250, 245, 236, 0.6);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* ─────────────── ENCOMENDAS ─────────────── */
+  .commission {
+    padding: 100px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+  .commission-inner {
+    max-width: 980px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    padding: 80px 40px;
+    background: var(--cream-deep);
+    border-radius: 4px;
+    border: 1.5px dashed var(--terracotta);
+  }
+  .commission .script-headline {
+    font-family: 'Caveat', cursive;
+    font-size: 48px;
+    color: var(--olive);
+    transform: rotate(-2deg);
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+  .commission h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(38px, 5vw, 64px);
+    line-height: 1;
+    margin-bottom: 20px;
+  }
+  .commission h2 em { font-style: italic; color: var(--terracotta-deep); }
+  .commission p {
+    font-size: 18px;
+    color: var(--ink-soft);
+    max-width: 560px;
+    margin: 0 auto 36px;
+  }
+  .commission-tags {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+  }
+  .commission-tags span {
+    font-size: 12px;
+    padding: 6px 14px;
+    border: 1px solid var(--ink);
+    border-radius: 999px;
+    letter-spacing: 0.05em;
+  }
+
+  /* ─────────────── FAQ ─────────────── */
+  .faq {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 100px 32px;
+  }
+  .faq-item {
+    border-bottom: 1px solid var(--line);
+    padding: 24px 0;
+    cursor: pointer;
+  }
+  .faq-q {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    color: var(--ink);
+    transition: color .2s;
+  }
+  .faq-item:hover .faq-q { color: var(--terracotta); }
+  .faq-toggle {
+    width: 30px; height: 30px;
+    border-radius: 50%;
+    border: 1px solid var(--ink);
+    display: grid; place-items: center;
+    font-size: 16px;
+    transition: all .3s;
+    flex-shrink: 0;
+  }
+  .faq-item.open .faq-toggle {
+    background: var(--ink);
+    color: var(--cream);
+    transform: rotate(45deg);
+  }
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .35s ease, padding-top .35s ease;
+    color: var(--ink-soft);
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 680px;
+  }
+  .faq-item.open .faq-a {
+    max-height: 280px;
+    padding-top: 14px;
+  }
+
+  /* ─────────────── FINAL CTA ─────────────── */
+  .final-cta {
+    background: var(--terracotta);
+    color: var(--cream);
+    padding: 90px 32px;
+    text-align: center;
+  }
+  .final-cta h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(34px, 4.5vw, 58px);
+    line-height: 1.05;
+    margin-bottom: 14px;
+  }
+  .final-cta h2 em { font-style: italic; }
+  .final-cta p {
+    font-size: 17px;
+    opacity: 0.9;
+    margin-bottom: 32px;
+    max-width: 520px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .final-cta .btn-primary {
+    background: var(--cream);
+    color: var(--terracotta-deep);
+  }
+  .final-cta .btn-primary:hover {
+    background: var(--ink);
+    color: var(--cream);
+  }
+
+  /* ─────────────── FOOTER ─────────────── */
+  footer {
+    background: var(--ink);
+    color: rgba(250, 245, 236, 0.7);
+    padding: 50px 32px 30px;
+    text-align: center;
+    font-size: 13px;
+  }
+  footer .brand-name { color: var(--cream); font-size: 26px; margin-bottom: 10px; display: block; }
+  footer p { max-width: 420px; margin: 0 auto 20px; }
+  footer .socials {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin: 20px 0;
+  }
+  footer .socials a {
+    width: 38px; height: 38px;
+    border: 1px solid rgba(250, 245, 236, 0.3);
+    border-radius: 50%;
+    display: grid; place-items: center;
+    color: var(--cream);
+    text-decoration: none;
+    transition: all .2s;
+  }
+  footer .socials a:hover {
+    background: var(--cream);
+    color: var(--ink);
+  }
+  footer .socials svg {
+    width: 18px; height: 18px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.6;
+  }
+  footer .fineprint {
+    opacity: 0.5;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(250, 245, 236, 0.1);
+  }
+
+  /* ─────────────── LIGHTBOX ─────────────── */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(43, 36, 29, 0.94);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 40px;
+    animation: fadeIn .3s;
+  }
+  .lightbox.open { display: flex; }
+  @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+  .lightbox-inner {
+    max-width: 1000px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    background: var(--cream);
+    border-radius: 2px;
+    overflow: hidden;
+    max-height: 90vh;
+  }
+  .lightbox-media {
+    aspect-ratio: 4/5;
+    background-size: cover;
+    background-position: center;
+  }
+  .lightbox-content {
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .lightbox-content .kicker {
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--terracotta);
+    margin-bottom: 14px;
+  }
+  .lightbox-content h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 36px;
+    line-height: 1.05;
+    margin-bottom: 14px;
+  }
+  .lightbox-content .desc {
+    color: var(--ink-soft);
+    margin-bottom: 24px;
+    font-size: 15px;
+  }
+  .lightbox-content .lb-price {
+    font-family: 'DM Serif Display', serif;
+    font-size: 36px;
+    color: var(--terracotta-deep);
+    margin-bottom: 8px;
+  }
+  .lightbox-content .lb-avail {
+    font-size: 13px;
+    color: var(--olive);
+    margin-bottom: 28px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .lightbox-content .lb-avail::before {
+    content: "";
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--olive);
+  }
+  .lightbox-close {
+    position: absolute;
+    top: 20px; right: 20px;
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: var(--cream);
+    color: var(--ink);
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+  /* ─────────────── RESPONSIVE ─────────────── */
+  @media (max-width: 960px) {
+    .nav-inner { padding: 14px 20px; }
+    nav ul { display: none; }
+    .hero {
+      grid-template-columns: 1fr;
+      gap: 40px;
+      padding: 40px 20px 60px;
+    }
+    .hero-collage { order: -1; max-width: 400px; margin: 0 auto; width: 100%; }
+    .features-grid { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    .grid { grid-template-columns: repeat(2, 1fr); padding: 0 20px; gap: 24px 16px; }
+    .process-inner { grid-template-columns: 1fr; gap: 40px; }
+    .process { padding: 70px 20px; }
+    .lightbox-inner { grid-template-columns: 1fr; max-height: 95vh; overflow-y: auto; }
+    .lightbox-media { aspect-ratio: 1/1; }
+    .lightbox-content { padding: 30px 24px; }
+    .commission-inner { padding: 50px 24px; }
+    .section-head { margin-bottom: 36px; padding: 0 20px; }
+    .catalog { padding: 60px 0; }
+    .features { padding: 60px 0; }
+    .faq { padding: 60px 20px; }
+  }
+  @media (max-width: 560px) {
+    .grid { grid-template-columns: 1fr; gap: 28px; }
+    .features-grid { grid-template-columns: 1fr; }
+    .card-media { aspect-ratio: 4/5; }
+    .hero h1 { font-size: 48px; }
+    .nav-cta { padding: 9px 14px; font-size: 12px; }
+    .brand-tag { display: none; }
+  }
+
+  /* ── Appear animation ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity .8s ease, transform .8s cubic-bezier(.2,.8,.2,1);
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#catalogo">Pular para o catálogo</a>
+
+<!-- ═══════════ TOPBAR ═══════════ -->
+<div class="topbar">
+  ✺ &nbsp; Feitos à mão, com muito carinho &nbsp; ✺ &nbsp; <strong>Aceito encomendas personalizadas</strong> &nbsp; ✺
+</div>
+
+<!-- ═══════════ NAV ═══════════ -->
+<nav class="main">
+  <div class="nav-inner">
+    <div class="brand">
+      <img class="brand-mark" src="logo.jpg" alt="Kicaju 7 Artes" width="44" height="44" />
+      <div>
+        <div class="brand-name">Kicaju 7 Artes</div>
+        <div class="brand-tag">Ateliê Artesanal</div>
+      </div>
+    </div>
+    <ul>
+      <li><a href="#catalogo">Catálogo</a></li>
+      <li><a href="#processo">Feitura</a></li>
+      <li><a href="#encomendas">Encomendas</a></li>
+      <li><a href="#faq">Dúvidas</a></li>
+    </ul>
+    <a class="nav-cta" href="#encomendas">Fazer pedido →</a>
+  </div>
+</nav>
+
+<!-- ═══════════ HERO ═══════════ -->
+<header class="hero">
+  <div>
+    <div class="hero-eyebrow">Coleção 2026 · Patch Apliqué</div>
+    <h1>Guardanapos<br>feitos com <em>carinho</em>.</h1>
+    <div class="accent-script">peça por peça.</div>
+    <p class="lede">
+      Cada guardanapo é costurado à mão em patch apliqué — uma técnica paciente de sobrepor retalhos, contornar com ponto caseado e deixar a peça única. Não existem dois iguais.
+    </p>
+
+    <div class="price-tag">
+      <div>
+        <div class="from">A partir de</div>
+        <div>
+          <span class="amount">R$ 20</span>
+          <span class="unit">,00 · unidade</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-ctas">
+      <a class="btn-primary" href="#catalogo">Ver o catálogo &nbsp;↓</a>
+      <a class="btn-ghost" href="#encomendas">Encomenda personalizada →</a>
+    </div>
+  </div>
+
+  <div class="hero-collage">
+    <div class="hero-img hero-img-1"></div>
+    <div class="hero-img hero-img-2"></div>
+    <div class="hero-sticker">
+      <div>
+        <small>só</small>
+        R$ 20<br>a peça
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════ DIFERENCIAIS ═══════════ -->
+<section class="features">
+  <div class="features-grid">
+    <div class="feature reveal">
+      <div class="feature-num">i</div>
+      <h3>Feito à mão</h3>
+      <p>Cada ponto é aplicado um a um. Sem máquina industrial, sem pressa.</p>
+    </div>
+    <div class="feature reveal">
+      <div class="feature-num">ii</div>
+      <h3>Peça única</h3>
+      <p>Os tecidos são escolhidos a dedo — nenhum guardanapo é igual a outro.</p>
+    </div>
+    <div class="feature reveal">
+      <div class="feature-num">iii</div>
+      <h3>Durável</h3>
+      <p>Ponto reforçado e barra firme. Feito para durar muitas lavagens.</p>
+    </div>
+    <div class="feature reveal">
+      <div class="feature-num">iv</div>
+      <h3>Personalizável</h3>
+      <p>Quer um modelo novo ou uma cor específica? Aceito encomendas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CATALOG ═══════════ -->
+<section id="catalogo" class="catalog">
+  <div class="section-head reveal">
+    <div class="kicker">O catálogo</div>
+    <h2>Coleção de <em>peças únicas</em></h2>
+    <div class="stitch-divider"><span>R$ 20,00 cada</span></div>
+    <p>Dez modelos prontos para envio. Clique em qualquer peça para ver detalhes e encomendar.</p>
+  </div>
+
+  <div class="filters reveal" role="group" aria-label="Filtrar catálogo por categoria">
+    <button class="filter-btn active" data-filter="todos" aria-pressed="true">Todos</button>
+    <button class="filter-btn" data-filter="pascoa" aria-pressed="false">Páscoa</button>
+    <button class="filter-btn" data-filter="cozinha" aria-pressed="false">Cozinha</button>
+    <button class="filter-btn" data-filter="floral" aria-pressed="false">Floral</button>
+    <button class="filter-btn" data-filter="festivo" aria-pressed="false">Festivo</button>
+  </div>
+
+  <div class="grid" id="productGrid">
+    <!-- Cards rendered by JS -->
+  </div>
+</section>
+
+<!-- ═══════════ PROCESSO ═══════════ -->
+<section id="processo" class="process">
+  <div class="process-inner">
+    <div class="reveal">
+      <div class="hero-eyebrow" style="color: #f7d3a8;">Como é feito</div>
+      <h2>Um guardanapo leva <em>horas</em> até chegar na sua mesa.</h2>
+      <p>Não é um produto de prateleira — é um pequeno projeto. Do primeiro risco ao último ponto, tudo passa pelas minhas mãos.</p>
+    </div>
+    <ol class="process-steps reveal">
+      <li>
+        <div>
+          <h4>Escolha do tecido</h4>
+          <small>Retalhos estampados selecionados a dedo para cada desenho.</small>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h4>Risco e recorte</h4>
+          <small>Cada peça do apliqué é riscada em papel e recortada com cuidado.</small>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h4>Aplicação e bordado</h4>
+          <small>Ponto caseado à mão contornando cada figura — o coração da técnica.</small>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h4>Acabamento e barra</h4>
+          <small>Barra de estampa coordenada, passada e embalada pronta para presentear.</small>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ═══════════ ENCOMENDAS ═══════════ -->
+<section id="encomendas" class="commission">
+  <div class="commission-inner reveal">
+    <div class="script-headline">faço sob medida</div>
+    <h2>Aceito <em>encomendas</em></h2>
+    <p>Tem uma data especial? Uma cor favorita? Um tema que não está no catálogo? Me conte sua ideia e eu costuro pra você.</p>
+    <div class="commission-tags">
+      <span>Chá de bebê</span>
+      <span>Casamento</span>
+      <span>Páscoa</span>
+      <span>Natal</span>
+      <span>Cozinha temática</span>
+      <span>Presentes</span>
+    </div>
+    <a class="btn-primary" href="#" data-wpp="Olá! Gostaria de fazer uma encomenda personalizada de guardanapos em patch apliqué.">
+      Chamar no WhatsApp &nbsp;→
+    </a>
+  </div>
+</section>
+
+<!-- ═══════════ FAQ ═══════════ -->
+<section id="faq" class="faq">
+  <div class="section-head" style="margin-bottom: 40px;">
+    <div class="kicker">Antes de perguntar</div>
+    <h2>Dúvidas <em>frequentes</em></h2>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">
+      <span>Quanto tempo leva para ficar pronto?</span>
+      <div class="faq-toggle">+</div>
+    </div>
+    <div class="faq-a">Peças do catálogo saem em até 3 dias úteis. Encomendas personalizadas levam entre 7 e 15 dias, dependendo do desenho e da quantidade.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">
+      <span>Como funciona a forma de pagamento?</span>
+      <div class="faq-toggle">+</div>
+    </div>
+    <div class="faq-a">Aceito Pix (com 5% de desconto), transferência, ou cartão via link de pagamento. Para encomendas, peço 50% de sinal para iniciar.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">
+      <span>Vocês fazem entregas?</span>
+      <div class="faq-toggle">+</div>
+    </div>
+    <div class="faq-a">Entrego pessoalmente na região ou envio pelos Correios para todo o Brasil. O frete é calculado por CEP no momento do pedido.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">
+      <span>Como lavo um guardanapo em patch apliqué?</span>
+      <div class="faq-toggle">+</div>
+    </div>
+    <div class="faq-a">Água fria, sabão neutro, de preferência à mão. Se for na máquina, use saquinho de proteção. Não passe ferro direto sobre o apliqué — use um pano por cima.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q">
+      <span>Posso escolher cores diferentes das do catálogo?</span>
+      <div class="faq-toggle">+</div>
+    </div>
+    <div class="faq-a">Sim! Essa é a mágica de ser feito à mão. Me mande uma referência de cor ou estampa e eu procuro os tecidos que combinam.</div>
+  </div>
+</section>
+
+<!-- ═══════════ FINAL CTA ═══════════ -->
+<section class="final-cta">
+  <h2>Leve um pedacinho<br>de <em>carinho</em> pra sua mesa.</h2>
+  <p>Catálogo atualizado toda semana. Estoque limitado — cada peça é única.</p>
+  <a class="btn-primary" href="#" data-wpp="Olá! Vi o catálogo e gostaria de fazer um pedido.">
+    Chamar no WhatsApp &nbsp;→
+  </a>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer>
+  <span class="brand-name serif">Kicaju 7 Artes</span>
+  <p>Guardanapos artesanais em patch apliqué. Pequeno ateliê, feito com calma.</p>
+  <div class="socials">
+    <a href="https://instagram.com/kcaju7artes" target="_blank" rel="noopener noreferrer" aria-label="Instagram @kcaju7artes">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+      </svg>
+    </a>
+    <a href="#" data-wpp="Olá! Vim pelo site da Kicaju 7 Artes e gostaria de saber mais." aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20.5 3.5A10 10 0 0 0 3.6 16.7L2 22l5.4-1.6a10 10 0 0 0 13.1-14A10 10 0 0 0 20.5 3.5z" />
+        <path d="M8.5 8.5c.3-.5.6-.5.9-.5h.7c.3 0 .6 0 .9.7l1 2.3c.2.5-.1.8-.3 1l-.6.6a.6.6 0 0 0-.1.7 7 7 0 0 0 3.4 3c.4.2.7.1.9-.1l.7-.8c.2-.3.5-.3.9-.2l2.2 1c.4.2.5.4.5.7v.6c0 .5-.4 1-1 1.2a9 9 0 0 1-7.9-2.2 9 9 0 0 1-2.3-7.8c.2-.7.6-1.1 1-1.2z" fill="currentColor" stroke="none" />
+      </svg>
+    </a>
+  </div>
+  <div class="fineprint">© 2026 · Kicaju 7 Artes · Feito à mão no Brasil</div>
+</footer>
+
+<!-- ═══════════ LIGHTBOX ═══════════ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbName" aria-hidden="true">
+  <div class="lightbox-inner">
+    <div class="lightbox-media" id="lbMedia" role="img" aria-label=""></div>
+    <div class="lightbox-content">
+      <div class="kicker" id="lbCategory">Modelo</div>
+      <h3 id="lbName">Nome</h3>
+      <p class="desc" id="lbDesc"></p>
+      <div class="lb-price">R$ 20,00</div>
+      <div class="lb-avail">Pronta entrega · peça única</div>
+      <a class="btn-primary" id="lbCta" href="#">Encomendar no WhatsApp →</a>
+    </div>
+  </div>
+  <button class="lightbox-close" id="lbClose" aria-label="Fechar detalhe do produto">×</button>
+</div>
+
+<script>
+  // ──────── CONFIG ────────
+  // Troque pelo seu número real no formato internacional (sem +, espaços ou traços)
+  const WHATSAPP_NUMBER = "5519997723152"; // ← edite aqui
+  const INSTAGRAM_HANDLE = "@kcaju7artes";
+
+  const products = [
+    { id: 1, name: "Bule de Chá", sub: "Coleção Cozinha", cat: "cozinha", img: "img/bule-cha.jpg", badge: "Mais vendido", desc: "Bule e xícara em tom verde folha aplicados com ponto caseado. Barra de estampa com bules coloridos — perfeito para quem ama um cantinho do chá." },
+    { id: 2, name: "Coelhinha & Cenouras", sub: "Coleção Páscoa", cat: "pascoa", img: "img/coelhinha-cenoura.jpg", badge: "Novo", desc: "Coelhinha em feltro com flor de fuxico aplicada e cenouras ao redor. Barra com estampa de ovos e flores — doce e delicado." },
+    { id: 3, name: "Coelho no Ovo", sub: "Coleção Páscoa", cat: "pascoa", img: "img/coelho-bolinhas.jpg", desc: "Coelhinho de bolinhas rosas saindo do ovo, com bordadinho à mão. Barra em estampa de casinhas e coelhos." },
+    { id: 4, name: "Coelho com Ovo Grande", sub: "Coleção Páscoa", cat: "pascoa", img: "img/coelho-ovo.jpg", desc: "Coelho dourado com ovo decorado em laço. Barra geométrica em tons terrosos — um clássico de Páscoa." },
+    { id: 5, name: "Coelho dos Corações", sub: "Coleção Páscoa", cat: "pascoa", img: "img/coelho-coracoes.jpg", desc: "Coelhinho de corpinho poá com corações em patchwork. Barra em estampa de ovos coloridos — fofura pura." },
+    { id: 6, name: "Borboleta Floral", sub: "Coleção Natureza", cat: "floral", img: "img/borboleta-floral.jpg", badge: "Destaque", desc: "Borboleta em tecido florido roxo sobre fundo escuro — uma peça dramática e elegante, para quem gosta de sair do óbvio." },
+    { id: 7, name: "Espantalho Festa Junina", sub: "Coleção Festivo", cat: "festivo", img: "img/espantalho.jpg", desc: "Espantalho sorridente com passarinho no ombro. Barra em patchwork colorido — o queridinho da festa junina." },
+    { id: 8, name: "Casinhas de Vila", sub: "Coleção Festivo", cat: "festivo", img: "img/casinhas.jpg", desc: "Duas casinhas com coraçõezinhos no telhado e jardim verde. Barra em patchwork amarelo e vermelho." },
+    { id: 9, name: "Flor Rosa", sub: "Coleção Floral", cat: "floral", img: "img/flor-rosa.jpg", desc: "Flor em pétalas florais com miolo de fuxico rosa — romântica e delicada. Barra em estampa miúda." },
+    { id: 10, name: "Passarinhos Apaixonados", sub: "Coleção Natureza", cat: "floral", img: "img/passarinhos.jpg", badge: "Novo", desc: "Casal de passarinhos num galho com coraçõezinhos. Barra floral com debrum verde em crochê — romântico de verdade." }
+  ];
+
+  // ──────── RENDER CARDS ────────
+  const grid = document.getElementById('productGrid');
+  function render(filter = 'todos') {
+    const list = filter === 'todos' ? products : products.filter(p => p.cat === filter);
+    grid.innerHTML = list.map(p => `
+      <article class="card reveal" data-id="${p.id}" tabindex="0" role="button" aria-label="Ver detalhes de ${p.name}, ${p.sub}">
+        <div class="card-media">
+          <img src="${p.img}" alt="${p.name} — ${p.sub}" loading="lazy" />
+          ${p.badge ? `<span class="card-badge ${p.badge === 'Novo' ? 'new' : ''}">${p.badge}</span>` : ''}
+          <span class="card-quick">Ver detalhes →</span>
+        </div>
+        <div class="card-info">
+          <div>
+            <div class="card-name">${p.name}</div>
+            <div class="card-sub">${p.sub}</div>
+          </div>
+          <div class="card-price">R$ 20</div>
+        </div>
+      </article>
+    `).join('');
+    // Re-attach reveal observer to new cards
+    observeReveal();
+    // Attach card click + keyboard
+    grid.querySelectorAll('.card').forEach(c => {
+      c.addEventListener('click', () => openLightbox(+c.dataset.id));
+      c.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openLightbox(+c.dataset.id);
+        }
+      });
+    });
+  }
+
+  // ──────── FILTERS ────────
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+      render(btn.dataset.filter);
+    });
+  });
+
+  // ──────── LIGHTBOX ────────
+  const lb = document.getElementById('lightbox');
+  const lbCloseBtn = document.getElementById('lbClose');
+  let lastFocused = null;
+  function openLightbox(id) {
+    const p = products.find(x => x.id === id);
+    if (!p) return;
+    lastFocused = document.activeElement;
+    const media = document.getElementById('lbMedia');
+    media.style.backgroundImage = `url('${p.img}')`;
+    media.setAttribute('aria-label', `${p.name} — ${p.sub}`);
+    document.getElementById('lbName').textContent = p.name;
+    document.getElementById('lbCategory').textContent = p.sub;
+    document.getElementById('lbDesc').textContent = p.desc;
+    const msg = `Olá! Tenho interesse no guardanapo "${p.name}" (R$ 20,00). Ainda está disponível?`;
+    document.getElementById('lbCta').href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+    lb.classList.add('open');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    // Foca no botão de fechar para leitores de tela
+    setTimeout(() => lbCloseBtn.focus(), 50);
+  }
+  function closeLightbox() {
+    if (!lb.classList.contains('open')) return;
+    lb.classList.remove('open');
+    lb.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocused && typeof lastFocused.focus === 'function') {
+      lastFocused.focus();
+    }
+  }
+  lbCloseBtn.addEventListener('click', closeLightbox);
+  lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lb.classList.contains('open')) closeLightbox();
+  });
+
+  // ──────── FAQ ────────
+  document.querySelectorAll('.faq-item').forEach(item => {
+    item.addEventListener('click', () => item.classList.toggle('open'));
+  });
+
+  // ──────── WHATSAPP BUTTONS ────────
+  document.querySelectorAll('[data-wpp]').forEach(el => {
+    el.addEventListener('click', (e) => {
+      e.preventDefault();
+      const msg = el.getAttribute('data-wpp');
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+    });
+  });
+
+  // ──────── REVEAL ANIMATION ────────
+  let observer;
+  function observeReveal() {
+    if (!observer) {
+      observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+    }
+    document.querySelectorAll('.reveal:not(.visible)').forEach(el => observer.observe(el));
+  }
+
+  render();
+  observeReveal();
+</script>
+
+</body>
+</html>
